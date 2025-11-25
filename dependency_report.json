@@ -1,0 +1,45 @@
+{
+  "timestamp": "2025-11-25T10:06:21.497946",
+  "requirements_file": "requirements.txt",
+  "summary": {
+    "total_packages": 8,
+    "outdated_packages": 3,
+    "vulnerable_packages": 0
+  },
+  "outdated": [
+    {
+      "name": "cyclonedx-python-lib",
+      "current": "9.1.0",
+      "latest": "11.5.0",
+      "type": "wheel"
+    },
+    {
+      "name": "pip",
+      "current": "25.2",
+      "latest": "25.3",
+      "type": "wheel"
+    },
+    {
+      "name": "safety-schemas",
+      "current": "0.0.16",
+      "latest": "0.0.17",
+      "type": "wheel"
+    }
+  ],
+  "vulnerabilities": [],
+  "current_versions": {
+    "requests": "2.18.4",
+    "Flask": "0.12.2",
+    "Django": "2.0",
+    "urllib3": "1.22",
+    "PyYAML": "3.12",
+    "numpy": "1.15.0",
+    "pandas": "0.22.0",
+    "pytest": "3.3.0"
+  },
+  "latest_versions": {
+    "cyclonedx-python-lib": "11.5.0",
+    "pip": "25.3",
+    "safety-schemas": "0.0.17"
+  }
+}

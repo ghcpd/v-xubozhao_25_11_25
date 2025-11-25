@@ -1,0 +1,9 @@
+# Sample outdated requirements for testing
+requests==2.18.4
+Flask==0.12.2
+Django==2.0
+urllib3==1.22
+PyYAML==3.12
+numpy==1.15.0
+pandas==0.22.0
+pytest==3.3.0
