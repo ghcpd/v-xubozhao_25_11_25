@@ -1,0 +1,13 @@
+# Dependency version diff report
+
+| Package | Before | After | Status |
+|---|---|---|---|
+| Django | ==2.0 | ==2.0 | Unchanged |
+| Flask | ==0.12.2 | ==0.12.5 | Updated |
+| PyYAML | ==3.12 | ==3.13 | Updated |
+| cryptography | ==2.6.1 | ==2.9.2 | Updated |
+| numpy | ==1.15.0 | ==1.26.4 | Updated |
+| pandas | ==0.22.0 | ==0.25.3 | Updated |
+| pytest | ==3.3.0 | ==3.10.1 | Updated |
+| requests | ==2.18.4 | ==2.32.5 | Updated |
+| urllib3 | ==1.22 | ==1.26.20 | Updated |
