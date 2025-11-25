@@ -1,0 +1,11 @@
+# Sample outdated requirements for testing
+# These are intentionally old versions with known updates available
+requests==2.25.0
+Flask==2.0.1
+urllib3==1.26.5
+certifi==2020.12.5
+charset-normalizer==2.0.0
+click==7.1.2
+Jinja2==3.0.1
+MarkupSafe==2.0.1
+Werkzeug==2.0.1
