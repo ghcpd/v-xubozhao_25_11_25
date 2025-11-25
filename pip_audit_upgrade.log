@@ -1,0 +1,22 @@
+Name            Version ID                  Fix Versions
+--------------- ------- ------------------- ------------
+eventlet        0.33.3  GHSA-3rq5-2g8h-59hc 0.35.2
+eventlet        0.33.3  GHSA-hw6f-rjfj-j7j7 0.40.3
+fastapi         0.100.0 PYSEC-2024-38       0.109.1
+h11             0.14.0  GHSA-vqfr-h8mv-ghfj 0.16.0
+jinja2          3.1.4   GHSA-q2x7-8rv6-6q7h 3.1.5
+jinja2          3.1.4   GHSA-gmj6-6f8f-6699 3.1.5
+jinja2          3.1.4   GHSA-cpwx-vrp4-4pq7 3.1.6
+python-socketio 5.10.0  GHSA-g8c6-8fjj-2r4m 5.14.0
+requests        2.31.0  GHSA-9wx4-h78v-vm56 2.32.0
+requests        2.31.0  GHSA-9hjg-9r4m-mvj7 2.32.4
+starlette       0.27.0  GHSA-f96h-pmfr-66vw 0.40.0
+starlette       0.27.0  GHSA-2c2j-9gv5-cj73 0.47.2
+urllib3         2.2.2   GHSA-48p4-8xcf-vxj5 2.5.0
+urllib3         2.2.2   GHSA-pq67-6m6q-mj2v 2.5.0
+werkzeug        3.0.1   GHSA-2g68-c3qc-8985 3.0.3
+werkzeug        3.0.1   GHSA-f9vj-2wh5-fj8j 3.0.6
+werkzeug        3.0.1   GHSA-q34m-jh98-gwm2 3.0.6
+Name  Skip Reason
+----- --------------------------------------------------------------------------------------
+black Dependency not found on PyPI and could not be audited: black (25.1.1.dev58+gabd5f0810)
