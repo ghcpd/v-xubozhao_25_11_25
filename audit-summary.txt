@@ -1,0 +1,6 @@
+Vulnerabilities before: 104
+Vulnerabilities after:  84
+Vulnerabilities reduced: 20
+
+Packages scanned before: 9
+Packages scanned after: 9

@@ -1,0 +1,11 @@
+Validation of installed packages vs requirements
+
+MISMATCH: requests installed 2.31.0 required 2.32.5
+MISMATCH: flask installed 3.0.0 required 0.12.5
+MISSING: django required 2.0 but not installed
+MISMATCH: urllib3 installed 2.2.2 required 1.26.20
+MISMATCH: pyyaml installed 6.0.2 required 3.13
+MISMATCH: numpy installed 2.3.4 required 1.26.4
+MISMATCH: pandas installed 2.3.3 required 0.25.3
+MISMATCH: pytest installed 8.2.2 required 3.10.1
+MISMATCH: cryptography installed 46.0.3 required 2.9.2
