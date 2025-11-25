@@ -1,0 +1,35 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.9, pytest-7.4.4, pluggy-0.13.1 -- E:\Bug Bash\11_25\Claude-haiku-4.5\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\Bug Bash\11_25\Claude-haiku-4.5
+plugins: anyio-4.11.0
+collecting ... collected 26 items
+
+test_dependency_suite.py::TestDependencyParsing::test_parse_requirements_valid PASSED [  3%]
+test_dependency_suite.py::TestDependencyParsing::test_parse_requirements_empty PASSED [  7%]
+test_dependency_suite.py::TestDependencyParsing::test_parse_requirements_mixed_formats PASSED [ 11%]
+test_dependency_suite.py::TestVersionComparison::test_version_upgrade_detection PASSED [ 15%]
+test_dependency_suite.py::TestVersionComparison::test_version_same PASSED [ 19%]
+test_dependency_suite.py::TestVersionComparison::test_version_comparison_major_minor_patch PASSED [ 23%]
+test_dependency_suite.py::TestReportGeneration::test_report_structure PASSED [ 26%]
+test_dependency_suite.py::TestReportGeneration::test_report_includes_all_packages PASSED [ 30%]
+test_dependency_suite.py::TestInstallationValidation::test_version_match PASSED [ 34%]
+test_dependency_suite.py::TestInstallationValidation::test_version_mismatch PASSED [ 38%]
+test_dependency_suite.py::TestInstallationValidation::test_all_packages_present PASSED [ 42%]
+test_dependency_suite.py::TestDependencyConflictDetection::test_conflict_detection_click PASSED [ 46%]
+test_dependency_suite.py::TestDependencyConflictDetection::test_conflict_resolution_click PASSED [ 50%]
+test_dependency_suite.py::TestRequirementsComparison::test_compare_requirements PASSED [ 53%]
+test_dependency_suite.py::TestRequirementsComparison::test_upgrade_count PASSED [ 57%]
+test_dependency_suite.py::TestEnvironmentSetup::test_venv_detection PASSED [ 61%]
+test_dependency_suite.py::TestReportOutput::test_report_timestamp PASSED [ 65%]
+test_dependency_suite.py::TestReportOutput::test_report_formatting PASSED [ 69%]
+test_dependency_suite.py::TestPackageMetadata::test_package_name_parsing PASSED [ 73%]
+test_dependency_suite.py::TestPackageMetadata::test_package_with_extras PASSED [ 76%]
+test_dependency_suite.py::TestErrorHandling::test_missing_file_handling PASSED [ 80%]
+test_dependency_suite.py::TestErrorHandling::test_invalid_version_format PASSED [ 84%]
+test_dependency_suite.py::TestBaselineData::test_8_packages_defined PASSED [ 88%]
+test_dependency_suite.py::TestBaselineData::test_package_versions_defined PASSED [ 92%]
+test_dependency_suite.py::TestUpgradeData::test_upgrade_targets_defined PASSED [ 96%]
+test_dependency_suite.py::TestUpgradeData::test_all_upgrades_are_higher PASSED [100%]
+
+============================= 26 passed in 0.20s ==============================

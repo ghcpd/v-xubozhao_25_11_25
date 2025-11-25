@@ -1,0 +1,17 @@
+================================================================================
+DEPENDENCY VERSION UPGRADE REPORT
+Generated: 2025-11-25 10:17:44
+================================================================================
+
+Package              Current Version      Updated Version      Status    
+--------------------------------------------------------------------------------
+Django               2.2.0                5.0.1                UPGRADED  
+Flask                1.1.0                3.0.0                UPGRADED  
+PyYAML               5.3                  6.0.1                UPGRADED  
+Werkzeug             1.0.0                3.0.1                UPGRADED  
+click                7.1.0                8.1.7                UPGRADED  
+pytest               6.0.0                7.4.4                UPGRADED  
+requests             2.25.0               2.32.0               UPGRADED  
+urllib3              1.26.0               2.1.0                UPGRADED  
+--------------------------------------------------------------------------------
+Total upgrades: 8
